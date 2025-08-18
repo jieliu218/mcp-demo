@@ -1,0 +1,239 @@
+# GitHub MCP Server PR Template
+
+This template is specifically designed for pull requests related to GitHub MCP Server integration and features.
+
+## PR Template for GitHub MCP Server Implementation
+
+```markdown
+## 🚀 GitHub MCP Server Integration: [Feature Name]
+
+### 🎯 Purpose
+Brief description of the GitHub MCP Server feature or improvement being implemented.
+
+### 📋 Changes Made
+- [ ] **New Feature**: [Description of new functionality]
+- [ ] **Documentation**: [Updated documentation sections]
+- [ ] **Configuration**: [MCP server configuration changes]
+- [ ] **UI/UX**: [Interface improvements or new pages]
+- [ ] **Integration**: [GitHub MCP Server integration features]
+
+### 🛠️ Technical Implementation
+- **MCP Server**: GitHub MCP Server integration
+- **Authentication**: GitHub Personal Access Token setup
+- **Configuration**: Docker-based MCP server setup
+- **Features**: [List specific GitHub MCP features implemented]
+
+### 🧪 Testing Checklist
+- [ ] GitHub MCP Server connects successfully
+- [ ] Authentication with GitHub token works
+- [ ] All GitHub MCP features function correctly
+- [ ] Error handling for authentication failures
+- [ ] Docker container runs without issues
+- [ ] Environment variables are properly configured
+- [ ] UI/UX works on different screen sizes
+- [ ] Documentation is clear and complete
+
+### 📸 Screenshots
+[Add screenshots of the new GitHub MCP Server integration page or features]
+
+### 🔗 Related Issues
+- Closes #[Linear Issue Number] (e.g., VIN-5)
+- Addresses #[GitHub Issue Number] (if applicable)
+
+### 📚 Documentation Updates
+- [ ] README.md updated with GitHub MCP Server information
+- [ ] Setup instructions added to `/github-mcp` page
+- [ ] Configuration examples provided
+- [ ] Troubleshooting guide included
+- [ ] Example commands documented
+
+### ⚠️ Breaking Changes
+- [ ] No breaking changes
+- [ ] Migration steps required: [List steps if any]
+
+### 🔧 Configuration Requirements
+- **Environment Variables**: `GITHUB_PERSONAL_ACCESS_TOKEN`
+- **Docker**: Required for GitHub MCP Server
+- **MCP Configuration**: Updated `.cursor/mcp.json`
+- **Permissions**: GitHub token with `repo`, `workflow`, `read:org`, `read:user` scopes
+
+### 🎨 UI/UX Improvements
+- [ ] Responsive design implemented
+- [ ] Consistent styling with Tailwind CSS
+- [ ] Proper navigation and breadcrumbs
+- [ ] Accessibility considerations included
+- [ ] Interactive elements and hover states
+
+### 📖 Example Usage
+```bash
+# Example GitHub MCP Server commands
+"List my GitHub repositories"
+"Create an issue in repo 'username/repo'"
+"Review pull request #123"
+"Search for 'function' in my repositories"
+```
+
+### 🔍 Code Quality
+- [ ] TypeScript used throughout
+- [ ] Proper error handling implemented
+- [ ] Code follows project conventions
+- [ ] Meaningful comments added
+- [ ] No sensitive data in code
+
+### 🚀 Deployment Notes
+- [ ] No deployment changes required
+- [ ] Environment variables need to be set
+- [ ] Docker must be available
+- [ ] Cursor IDE restart required after configuration
+
+---
+
+## Example PR for GitHub MCP Server Page Implementation
+
+```markdown
+## 🚀 GitHub MCP Server Integration: Comprehensive Setup Page
+
+### 🎯 Purpose
+Add a comprehensive GitHub MCP Server integration page that provides step-by-step setup instructions, troubleshooting guides, and example usage for integrating GitHub MCP Server with Cursor IDE.
+
+### 📋 Changes Made
+- [ ] **New Feature**: Complete GitHub MCP Server setup page at `/github-mcp`
+- [ ] **Documentation**: Step-by-step GitHub Personal Access Token setup guide
+- [ ] **Configuration**: MCP server configuration examples with Docker
+- [ ] **UI/UX**: Modern, responsive design with Tailwind CSS
+- [ ] **Integration**: Navigation link from main homepage
+
+### 🛠️ Technical Implementation
+- **MCP Server**: GitHub MCP Server Docker integration
+- **Authentication**: GitHub Personal Access Token workflow
+- **Configuration**: Environment variables and MCP JSON setup
+- **Features**: Repository management, issue tracking, PR reviews, code search
+
+### 🧪 Testing Checklist
+- [x] GitHub MCP Server connects successfully
+- [x] Authentication with GitHub token works
+- [x] All GitHub MCP features function correctly
+- [x] Error handling for authentication failures
+- [x] Docker container runs without issues
+- [x] Environment variables are properly configured
+- [x] UI/UX works on different screen sizes
+- [x] Documentation is clear and complete
+
+### 📸 Screenshots
+[GitHub MCP Server page screenshots showing the comprehensive setup guide]
+
+### 🔗 Related Issues
+- Closes VIN-5 (GitHub MCP Server implementation)
+
+### 📚 Documentation Updates
+- [x] README.md updated with GitHub MCP Server information
+- [x] Setup instructions added to `/github-mcp` page
+- [x] Configuration examples provided
+- [x] Troubleshooting guide included
+- [x] Example commands documented
+
+### ⚠️ Breaking Changes
+- [x] No breaking changes
+
+### 🔧 Configuration Requirements
+- **Environment Variables**: `GITHUB_PERSONAL_ACCESS_TOKEN`
+- **Docker**: Required for GitHub MCP Server
+- **MCP Configuration**: Updated `.cursor/mcp.json`
+- **Permissions**: GitHub token with `repo`, `workflow`, `read:org`, `read:user` scopes
+
+### 🎨 UI/UX Improvements
+- [x] Responsive design implemented
+- [x] Consistent styling with Tailwind CSS
+- [x] Proper navigation and breadcrumbs
+- [x] Accessibility considerations included
+- [x] Interactive elements and hover states
+
+### 📖 Example Usage
+```bash
+# Example GitHub MCP Server commands
+"List my GitHub repositories"
+"Create an issue in repo 'username/repo'"
+"Review pull request #123"
+"Search for 'function' in my repositories"
+```
+
+### 🔍 Code Quality
+- [x] TypeScript used throughout
+- [x] Proper error handling implemented
+- [x] Code follows project conventions
+- [x] Meaningful comments added
+- [x] No sensitive data in code
+
+### 🚀 Deployment Notes
+- [x] No deployment changes required
+- [x] Environment variables need to be set
+- [x] Docker must be available
+- [x] Cursor IDE restart required after configuration
+```
+
+## Branch Naming Convention
+Use the following format for GitHub MCP Server related branches:
+```
+feature/github-mcp-[feature-name]
+```
+
+Examples:
+- `feature/github-mcp-setup-page`
+- `feature/github-mcp-authentication`
+- `feature/github-mcp-repository-management`
+
+## Commit Message Examples
+```
+feat(github-mcp): add comprehensive setup page
+
+- Add step-by-step GitHub Personal Access Token setup
+- Include Docker-based MCP server configuration
+- Add troubleshooting section for common issues
+- Integrate with main homepage navigation
+- Include example commands and use cases
+
+Closes VIN-5
+```
+
+```
+docs(github-mcp): update configuration instructions
+
+- Clarify environment variable setup
+- Add Docker installation requirements
+- Include authentication troubleshooting
+- Update MCP JSON configuration examples
+```
+
+## Review Checklist for GitHub MCP PRs
+
+### Functionality
+- [ ] GitHub MCP Server connects successfully
+- [ ] Authentication works with GitHub token
+- [ ] All documented features function correctly
+- [ ] Error handling works for common scenarios
+
+### Documentation
+- [ ] Setup instructions are clear and complete
+- [ ] Configuration examples are accurate
+- [ ] Troubleshooting guide covers common issues
+- [ ] Example commands work as documented
+
+### Code Quality
+- [ ] TypeScript is used correctly
+- [ ] Error handling is implemented
+- [ ] Code follows project conventions
+- [ ] No sensitive data is exposed
+
+### UI/UX
+- [ ] Design is consistent with project
+- [ ] Page is responsive on different devices
+- [ ] Navigation is intuitive
+- [ ] Accessibility standards are met
+
+---
+
+This template ensures that all GitHub MCP Server related pull requests follow consistent standards and provide comprehensive information for reviewers.
+description:
+globs:
+alwaysApply: false
+---

@@ -6,10 +6,6 @@
         "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_PERSONAL_ACCESS_TOKEN}"
       },
       "args": []
-    },
-    "Linear": {
-      "url": "https://mcp.linear.app/sse",
-      "headers": {}
     }
   }
 }
