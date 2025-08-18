@@ -1,3 +1,65 @@
----
+# MCP Demo Project Rules
+
+This project demonstrates Cursor IDE, Model Context Protocol (MCP), and Rules-based development using GitHub and Linear as examples.
+
+## Project Purpose
+- Demonstrate MCP server integrations (GitHub, Linear)
+- Showcase Cursor rules and AI behavior customization
+- Provide practical examples of AI-assisted development workflows
+- Create a reference implementation for MCP usage
+
+## Development Guidelines
+
+### Code Quality
+- Use TypeScript for all new code
+- Follow Next.js 15 App Router conventions
+- Implement proper error handling
+- Write clear, documented code
+- Use Tailwind CSS for styling
+
+### MCP Integration Patterns
+- Always demonstrate MCP server capabilities when relevant
+- Show both GitHub and Linear MCP examples when possible
+- Document MCP usage patterns and best practices
+- Include error handling for MCP operations
+
+### Documentation Standards
+- Update README.md with new features and examples
+- Document MCP server configurations
+- Include setup instructions for new integrations
+- Provide clear examples of rules usage
+
+### Security Practices
+- Never hardcode API tokens or secrets
+- Use environment variables for all sensitive data
+- Keep .env files in .gitignore
+- Document required environment variables
+
+## MCP Server Usage
+
+### GitHub MCP Server
+- Use for repository management, issue tracking, PR reviews
+- Demonstrate code search and analysis capabilities
+- Show workflow automation examples
+- Include proper error handling for API rate limits
+
+### Linear MCP Server (Future)
+- Use for project management and issue tracking
+- Demonstrate team collaboration features
+- Show sprint planning and progress monitoring
+- Include integration with GitHub issues
+
+## AI Behavior Guidelines
+- Always explain MCP concepts when introducing new features
+- Provide context about why certain patterns are used
+- Suggest improvements and alternative approaches
+- Ask clarifying questions when requirements are unclear
+- Demonstrate best practices for MCP server configuration
+
+## Project Structure
+- Keep MCP configurations in .cursor/mcp.json
+- Store rules in .cursor/rules/
+- Use src/app/ for Next.js components
+- Maintain clear separation between demo code and production patterns
 alwaysApply: true
 ---

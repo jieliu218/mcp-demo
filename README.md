@@ -1,36 +1,104 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# MCP Demo Project
 
-## Getting Started
+A comprehensive demonstration of **Cursor IDE**, **Model Context Protocol (MCP)**, and **Rules-based development** using GitHub and Linear as examples.
 
-First, run the development server:
+## 🎯 Project Purpose
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+This project serves as a practical demonstration of:
+
+- **Cursor IDE** - Advanced AI-powered code editor
+- **MCP (Model Context Protocol)** - Connecting AI assistants to external tools and APIs
+- **Rules-based Development** - Using `.cursor/rules/` to guide AI behavior
+- **GitHub Integration** - Managing repositories, issues, PRs via MCP
+- **Linear Integration** - Project management and issue tracking via MCP
+
+## 🚀 Features
+
+### MCP Server Integrations
+- **GitHub MCP Server** - Repository management, issue tracking, PR reviews
+- **Linear MCP Server** - Project management, issue tracking, team collaboration
+- **Custom Rules** - Tailored AI behavior for specific workflows
+
+### Development Stack
+- **Next.js 15.4.6** - Latest React framework with App Router
+- **TypeScript** - Type-safe development
+- **Tailwind CSS v4** - Modern styling
+- **ESLint** - Code quality and consistency
+
+## 📁 Project Structure
+
+```
+mcp-demo/
+├── .cursor/
+│   ├── rules/
+│   │   └── mcp-demo.mdc          # Cursor rules for this project
+│   └── mcp.json                  # MCP server configurations
+├── src/
+│   └── app/                      # Next.js App Router
+├── env.example                   # Environment variables template
+└── README.md                     # This file
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠️ Setup
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 1. Environment Variables
+Copy `env.example` to `.env.local` and configure your tokens:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+# GitHub Personal Access Token
+GITHUB_PERSONAL_ACCESS_TOKEN=your_github_token_here
 
-## Learn More
+# Linear API Key (optional)
+LINEAR_API_KEY=your_linear_api_key_here
+```
 
-To learn more about Next.js, take a look at the following resources:
+### 2. Install Dependencies
+```bash
+npm install
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 3. Start Development Server
+```bash
+npm run dev
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🎮 MCP Demonstrations
 
-## Deploy on Vercel
+### GitHub MCP Examples
+- Repository management
+- Issue creation and tracking
+- Pull request reviews
+- Code search and analysis
+- Workflow automation
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Linear MCP Examples
+- Project management
+- Issue tracking
+- Team collaboration
+- Sprint planning
+- Progress monitoring
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Rules-based Development
+- Custom AI behavior patterns
+- Project-specific guidelines
+- Code quality enforcement
+- Workflow automation
+
+## 📚 Learning Resources
+
+- [Cursor IDE Documentation](https://cursor.sh/docs)
+- [Model Context Protocol](https://modelcontextprotocol.io/)
+- [GitHub MCP Server](https://github.com/github/github-mcp-server)
+- [Linear API Documentation](https://developers.linear.app/)
+
+## 🤝 Contributing
+
+This is a demonstration project. Feel free to:
+- Experiment with different MCP servers
+- Add new rules and workflows
+- Explore different use cases
+- Share your findings and improvements
+
+## 📄 License
+
+MIT License - feel free to use this as a template for your own MCP demonstrations!
