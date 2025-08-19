@@ -1,0 +1,300 @@
+# Pull Request Guidelines
+
+This rule provides comprehensive guidelines for creating and managing pull requests in the MCP Demo project, with specific focus on MCP-related features and integrations.
+
+## PR Creation Guidelines
+
+### When to Create a PR
+- New feature implementations (like GitHub MCP Server integration)
+- Bug fixes and improvements
+- Documentation updates
+- Configuration changes
+- Dependency updates
+- Code refactoring
+
+### PR Title Standards
+- Use conventional commit format: `type(scope): description`
+- Examples:
+  - `feat(github-mcp): add comprehensive GitHub MCP Server integration page`
+  - `docs(setup): update MCP configuration instructions`
+  - `fix(linear): resolve authentication issues with Linear MCP`
+  - `refactor(ui): improve responsive design for MCP demo pages`
+
+### PR Description Template
+```markdown
+## 🎯 Purpose
+Brief description of what this PR accomplishes
+
+## 📋 Changes Made
+- [ ] Feature A: Description of changes
+- [ ] Feature B: Description of changes
+- [ ] Bug Fix: Description of fix
+
+## 🧪 Testing
+- [ ] Manual testing completed
+- [ ] MCP server integration tested
+- [ ] UI/UX verified on different screen sizes
+- [ ] Documentation updated
+
+## 📸 Screenshots (if applicable)
+Add screenshots for UI changes
+
+## 🔗 Related Issues
+- Closes #[issue-number]
+- Addresses #[issue-number]
+
+## 📚 Documentation
+- [ ] README.md updated
+- [ ] Code comments added
+- [ ] API documentation updated (if applicable)
+
+## ⚠️ Breaking Changes
+List any breaking changes or migration steps required
+```
+
+## MCP-Specific PR Guidelines
+
+### GitHub MCP Server PRs
+When creating PRs for GitHub MCP Server features:
+
+1. **Configuration Changes**
+   - Always include updated `.cursor/mcp.json` examples
+   - Document environment variable requirements
+   - Provide troubleshooting steps
+
+2. **Integration Features**
+   - Include step-by-step setup instructions
+   - Add example commands and use cases
+   - Document authentication requirements
+   - Provide error handling examples
+
+3. **UI/UX Improvements**
+   - Ensure responsive design
+   - Include accessibility considerations
+   - Add proper navigation and breadcrumbs
+   - Use consistent styling with Tailwind CSS
+
+### Linear MCP Server PRs
+When creating PRs for Linear MCP Server features:
+
+1. **Authentication Setup**
+   - Document OAuth flow requirements
+   - Include API key setup instructions
+   - Provide troubleshooting for auth issues
+
+2. **Issue Management**
+   - Include issue creation examples
+   - Document status management
+   - Add team collaboration features
+
+### General MCP PR Requirements
+
+1. **Documentation**
+   - Update relevant README sections
+   - Include setup instructions
+   - Add troubleshooting guides
+   - Provide example configurations
+
+2. **Code Quality**
+   - Follow TypeScript best practices
+   - Use proper error handling
+   - Include type definitions
+   - Add meaningful comments
+
+3. **Testing**
+   - Test MCP server connections
+   - Verify authentication flows
+   - Check error scenarios
+   - Validate UI interactions
+
+## PR Review Guidelines
+
+### What to Look For
+1. **Functionality**
+   - Does the feature work as expected?
+   - Are MCP servers properly configured?
+   - Is authentication working correctly?
+
+2. **Code Quality**
+   - Is the code well-structured?
+   - Are there proper error handlers?
+   - Is TypeScript used correctly?
+
+3. **Documentation**
+   - Are setup instructions clear?
+   - Is the README updated?
+   - Are examples provided?
+
+4. **UI/UX**
+   - Is the design consistent?
+   - Is it responsive?
+   - Are accessibility standards met?
+
+### Review Comments
+- Be constructive and specific
+- Suggest improvements with examples
+- Ask questions when unclear
+- Provide positive feedback for good work
+
+## PR Templates for Common Scenarios
+
+### New MCP Integration
+```markdown
+## 🚀 New MCP Integration: [Integration Name]
+
+### What's New
+- Integration with [MCP Server Name]
+- New features: [list features]
+- Configuration options: [list options]
+
+### Setup Instructions
+1. Step 1: [description]
+2. Step 2: [description]
+3. Step 3: [description]
+
+### Testing Checklist
+- [ ] MCP server connects successfully
+- [ ] Authentication works properly
+- [ ] All features function as expected
+- [ ] Error handling works correctly
+- [ ] Documentation is complete
+
+### Screenshots
+[Add relevant screenshots]
+```
+
+### Bug Fix
+```markdown
+## 🐛 Bug Fix: [Brief Description]
+
+### Problem
+Describe the issue that was fixed
+
+### Solution
+Explain how the problem was resolved
+
+### Testing
+- [ ] Issue is resolved
+- [ ] No new issues introduced
+- [ ] Related functionality still works
+
+### Related Issues
+- Fixes #[issue-number]
+```
+
+### Documentation Update
+```markdown
+## 📚 Documentation Update: [Topic]
+
+### Changes Made
+- Updated [specific documentation]
+- Added [new sections]
+- Clarified [existing content]
+
+### Impact
+Explain how this improves the project
+
+### Review Focus
+- [ ] Instructions are clear
+- [ ] Examples are accurate
+- [ ] Links work correctly
+- [ ] Formatting is consistent
+```
+
+## Commit Message Guidelines
+
+### Format
+```
+type(scope): description
+
+[optional body]
+
+[optional footer]
+```
+
+### Types
+- `feat`: New feature
+- `fix`: Bug fix
+- `docs`: Documentation changes
+- `style`: Code style changes
+- `refactor`: Code refactoring
+- `test`: Adding tests
+- `chore`: Maintenance tasks
+
+### Examples
+```
+feat(github-mcp): add comprehensive integration page
+
+- Add step-by-step setup instructions
+- Include troubleshooting section
+- Add example commands and use cases
+- Integrate with main homepage navigation
+
+Closes #VIN-5
+```
+
+## Branch Naming Conventions
+
+### Format
+```
+type/description
+```
+
+### Examples
+- `feature/github-mcp-integration`
+- `fix/linear-auth-issue`
+- `docs/update-setup-instructions`
+- `refactor/mcp-configuration`
+
+## PR Size Guidelines
+
+### Small PRs (< 200 lines)
+- Quick fixes
+- Documentation updates
+- Minor UI improvements
+
+### Medium PRs (200-500 lines)
+- New features
+- Significant refactoring
+- Multiple related changes
+
+### Large PRs (> 500 lines)
+- Major feature implementations
+- Complete rewrites
+- Multiple integrations
+
+**Note**: Break large PRs into smaller, focused PRs when possible.
+
+## Final Checklist
+
+Before submitting a PR:
+- [ ] Code follows project conventions
+- [ ] All tests pass
+- [ ] Documentation is updated
+- [ ] Screenshots included (if applicable)
+- [ ] PR description is complete
+- [ ] Related issues are linked
+- [ ] Branch is up to date with main
+- [ ] No sensitive data is included
+
+## Automation and Tools
+
+### Recommended Tools
+- GitHub CLI for PR management
+- Conventional Commits for commit messages
+- PR templates for consistency
+- Automated testing for validation
+
+### GitHub Actions
+- Ensure CI/CD pipelines pass
+- Check for security vulnerabilities
+- Validate code formatting
+- Run automated tests
+
+---
+
+This rule ensures consistent, high-quality pull requests that maintain the project's standards and provide clear documentation for MCP integrations and features.
+description:
+globs:
+alwaysApply: false
+---
