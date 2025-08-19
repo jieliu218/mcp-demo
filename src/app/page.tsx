@@ -120,7 +120,9 @@ export default function Home() {
                 <svg className="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"/>
                 </svg>
-                Linear MCP Server
+                <Link href="/linear-mcp" className="hover:text-blue-600 transition-colors">
+                  Linear MCP Server
+                </Link>
               </h3>
               <div className="space-y-2 text-sm text-gray-600">
                 <div className="flex items-center">
@@ -190,6 +192,9 @@ export default function Home() {
             </Link>
             <Link href="https://github.com/github/github-mcp-server" className="text-blue-500 hover:text-blue-600">
               GitHub MCP Server
+            </Link>
+            <Link href="https://github.com/modelcontextprotocol/server-linear" className="text-blue-500 hover:text-blue-600">
+              Linear MCP Server
             </Link>
           </div>
         </div>
